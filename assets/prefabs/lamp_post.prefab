@@ -1,0 +1,121 @@
+{
+  "Version": 2,
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "d7ccac09-6489-4f11-ad9c-c45acd9f53b0",
+      "Components": {
+        "Name": {
+          "Value": "Lamp Post"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.9,
+            1.9,
+            1.9
+          ]
+        }
+      }
+    },
+    {
+      "ID": "f9210155-b80c-4b59-a9a2-4bf10f191b2a",
+      "Parent": "d7ccac09-6489-4f11-ad9c-c45acd9f53b0",
+      "Components": {
+        "Name": {
+          "Value": "lightpostSingle 1"
+        },
+        "Transform": {
+          "Position": [
+            0.05,
+            0,
+            0.02
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/graveyard/lightpostSingle.glb#mesh/0",
+          "Material": "assets/materials/fence.material"
+        }
+      }
+    },
+    {
+      "ID": "2ae9c601-6917-43f0-9c99-387e16fc55d7",
+      "Parent": "d7ccac09-6489-4f11-ad9c-c45acd9f53b0",
+      "Components": {
+        "Name": {
+          "Value": "lightpostSingle 2"
+        },
+        "Transform": {
+          "Position": [
+            0.05,
+            0,
+            0.02
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/graveyard/lightpostSingle.glb#mesh/0/1",
+          "Material": "assets/materials/dark.material"
+        }
+      }
+    },
+    {
+      "ID": "17be4b54-7d44-46f8-8782-313257d92353",
+      "Parent": "d7ccac09-6489-4f11-ad9c-c45acd9f53b0",
+      "Components": {
+        "Name": {
+          "Value": "lightpostSingle 3"
+        },
+        "Transform": {
+          "Position": [
+            0.05,
+            0,
+            0.02
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/graveyard/lightpostSingle.glb#mesh/0/2",
+          "Material": "assets/materials/glass_off.material"
+        }
+      }
+    }
+  ]
+}

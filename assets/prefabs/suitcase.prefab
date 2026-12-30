@@ -1,0 +1,61 @@
+{
+  "Version": 2,
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "645c902b-54e2-41da-9f9a-92fa8c1d606f",
+      "Components": {
+        "Name": {
+          "Value": "Suitcase"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            90,
+            0
+          ],
+          "Scale": [
+            0.92,
+            0.92,
+            0.92
+          ]
+        }
+      }
+    },
+    {
+      "ID": "2b4eb248-b47e-4ff2-a03c-4ebfbdf1ddac",
+      "Parent": "645c902b-54e2-41da-9f9a-92fa8c1d606f",
+      "Components": {
+        "Name": {
+          "Value": "Suitcase"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/suitcase.glb#mesh/0",
+          "Material": "assets/models/polypizza/suitcase.glb#material/0"
+        }
+      }
+    }
+  ]
+}

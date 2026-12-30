@@ -1,0 +1,121 @@
+{
+  "Version": 2,
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "4eccd7d9-5b6c-4a4d-a72c-a3e85801c2e1",
+      "Components": {
+        "Name": {
+          "Value": "Clipboard"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            82,
+            90
+          ],
+          "Scale": [
+            0.78,
+            0.78,
+            0.78
+          ]
+        }
+      }
+    },
+    {
+      "ID": "7b99cc35-b6c1-4489-b6bf-b36435107c90",
+      "Parent": "4eccd7d9-5b6c-4a4d-a72c-a3e85801c2e1",
+      "Components": {
+        "Name": {
+          "Value": "Clipboard 1"
+        },
+        "Transform": {
+          "Position": [
+            0.029,
+            0.106,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/clipboard.glb#mesh/0",
+          "Material": "assets/materials/leather.material"
+        }
+      }
+    },
+    {
+      "ID": "9290d0bd-c6d3-4fb8-baef-9df3e35c4f1b",
+      "Parent": "4eccd7d9-5b6c-4a4d-a72c-a3e85801c2e1",
+      "Components": {
+        "Name": {
+          "Value": "Clipboard 2"
+        },
+        "Transform": {
+          "Position": [
+            0.029,
+            0.106,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/clipboard.glb#mesh/0/1",
+          "Material": "assets/materials/paper.material"
+        }
+      }
+    },
+    {
+      "ID": "699879e8-5253-4015-9b4e-31c99cdd181c",
+      "Parent": "4eccd7d9-5b6c-4a4d-a72c-a3e85801c2e1",
+      "Components": {
+        "Name": {
+          "Value": "Clipboard 3"
+        },
+        "Transform": {
+          "Position": [
+            0.029,
+            0.106,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/clipboard.glb#mesh/0/2",
+          "Material": "assets/materials/metal.material"
+        }
+      }
+    }
+  ]
+}

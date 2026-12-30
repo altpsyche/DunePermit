@@ -1,0 +1,237 @@
+{
+  "Version": 2,
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "7aeff54e-808c-46a6-9f49-2fba47a1fca7",
+      "Components": {
+        "Name": {
+          "Value": "Visitor"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ID": "4c3396cf-7601-48b7-aee2-002f906bfdc1",
+      "Parent": "7aeff54e-808c-46a6-9f49-2fba47a1fca7",
+      "Components": {
+        "Name": {
+          "Value": "Character"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            180,
+            0
+          ],
+          "Scale": [
+            0.11,
+            0.11,
+            0.11
+          ]
+        }
+      }
+    },
+    {
+      "ID": "677de7c6-7cbb-4a6d-92d9-b29d96345e04",
+      "Parent": "4c3396cf-7601-48b7-aee2-002f906bfdc1",
+      "Components": {
+        "Name": {
+          "Value": "Body"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/characters/advancedCharacter.gltf#mesh/0",
+          "Material": "assets/materials/skin_woman.material"
+        }
+      }
+    },
+    {
+      "ID": "736d4796-33c5-4cdf-8021-2c2684950c16",
+      "Parent": "4c3396cf-7601-48b7-aee2-002f906bfdc1",
+      "Components": {
+        "Name": {
+          "Value": "Head"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/characters/advancedCharacter.gltf#mesh/1",
+          "Material": "assets/materials/skin_woman.material"
+        }
+      }
+    },
+    {
+      "ID": "695e57a1-414e-4475-85a8-66cd1c42d0fe",
+      "Parent": "4c3396cf-7601-48b7-aee2-002f906bfdc1",
+      "Components": {
+        "Name": {
+          "Value": "Left Arm"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/characters/advancedCharacter.gltf#mesh/2",
+          "Material": "assets/materials/skin_woman.material"
+        }
+      }
+    },
+    {
+      "ID": "6a6566f3-0681-4a3c-9aaf-12a5c7a20213",
+      "Parent": "4c3396cf-7601-48b7-aee2-002f906bfdc1",
+      "Components": {
+        "Name": {
+          "Value": "Right Arm"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/characters/advancedCharacter.gltf#mesh/3",
+          "Material": "assets/materials/skin_woman.material"
+        }
+      }
+    },
+    {
+      "ID": "7f8b4370-6c1f-4291-8ec4-11835a28ede2",
+      "Parent": "4c3396cf-7601-48b7-aee2-002f906bfdc1",
+      "Components": {
+        "Name": {
+          "Value": "Left Leg"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/characters/advancedCharacter.gltf#mesh/4",
+          "Material": "assets/materials/skin_woman.material"
+        }
+      }
+    },
+    {
+      "ID": "2e2aa17d-6efb-40f4-bdb4-8b3f8d95605b",
+      "Parent": "4c3396cf-7601-48b7-aee2-002f906bfdc1",
+      "Components": {
+        "Name": {
+          "Value": "Right Leg"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/characters/advancedCharacter.gltf#mesh/5",
+          "Material": "assets/materials/skin_woman.material"
+        }
+      }
+    }
+  ]
+}

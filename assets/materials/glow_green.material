@@ -1,0 +1,15 @@
+{
+  "baseColor": [
+    0,
+    0,
+    0,
+    1.0
+  ],
+  "metallic": 0.0,
+  "roughness": 0.5,
+  "emissive": [
+    0.03,
+    0.75,
+    0.14
+  ]
+}

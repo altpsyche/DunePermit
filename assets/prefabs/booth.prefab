@@ -1,0 +1,1514 @@
+{
+  "Version": 2,
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Booth"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ID": "eec825ae-8c59-4aff-b6c0-4a88d008402e",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Window Wall"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            1.5
+          ],
+          "Rotation": [
+            0,
+            90,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "69892917-62cf-4f87-9b0e-03f44ce249fc",
+      "Parent": "eec825ae-8c59-4aff-b6c0-4a88d008402e",
+      "Components": {
+        "Name": {
+          "Value": "wall-window-wide-square"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/wall-window-wide-square.glb#mesh/0",
+          "Material": "assets/materials/wall.material"
+        }
+      }
+    },
+    {
+      "ID": "14bded0f-6855-431a-b652-3db242488f8c",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Left Wall 1"
+        },
+        "Transform": {
+          "Position": [
+            2.5,
+            0,
+            0.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "c4a61af4-bfce-4ca2-8892-c1c77d12210f",
+      "Parent": "14bded0f-6855-431a-b652-3db242488f8c",
+      "Components": {
+        "Name": {
+          "Value": "wall"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/wall.glb#mesh/0",
+          "Material": "assets/materials/wall.material"
+        }
+      }
+    },
+    {
+      "ID": "a230bfce-eedd-430c-9acc-2ba9186f58fa",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Left Wall 2"
+        },
+        "Transform": {
+          "Position": [
+            2.5,
+            0,
+            -2.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "77840c84-88f8-4b65-82fc-419ee5b9cdfa",
+      "Parent": "a230bfce-eedd-430c-9acc-2ba9186f58fa",
+      "Components": {
+        "Name": {
+          "Value": "wall"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/wall.glb#mesh/0",
+          "Material": "assets/materials/wall.material"
+        }
+      }
+    },
+    {
+      "ID": "a4162af9-1726-4eb2-be52-d3678c2f5edc",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Right Wall 1"
+        },
+        "Transform": {
+          "Position": [
+            -2.5,
+            0,
+            0.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "3a59d34f-0b85-4774-92dc-bf8237f27bb8",
+      "Parent": "a4162af9-1726-4eb2-be52-d3678c2f5edc",
+      "Components": {
+        "Name": {
+          "Value": "wall"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/wall.glb#mesh/0",
+          "Material": "assets/materials/wall.material"
+        }
+      }
+    },
+    {
+      "ID": "4a768677-b8fa-45de-8c2b-c0061c02b6de",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Right Wall 2"
+        },
+        "Transform": {
+          "Position": [
+            -2.5,
+            0,
+            -2.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "ee82fe20-b1dd-4420-9f32-851132a5caf8",
+      "Parent": "4a768677-b8fa-45de-8c2b-c0061c02b6de",
+      "Components": {
+        "Name": {
+          "Value": "wall"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/wall.glb#mesh/0",
+          "Material": "assets/materials/wall.material"
+        }
+      }
+    },
+    {
+      "ID": "06dbe3b7-6a4d-4832-a2e7-ec9cc7445012",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Back Wall 1"
+        },
+        "Transform": {
+          "Position": [
+            1.25,
+            0,
+            -3.5
+          ],
+          "Rotation": [
+            0,
+            90,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "d8fa59ac-971f-47f7-b618-11e2ae117f51",
+      "Parent": "06dbe3b7-6a4d-4832-a2e7-ec9cc7445012",
+      "Components": {
+        "Name": {
+          "Value": "wall"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/wall.glb#mesh/0",
+          "Material": "assets/materials/wall.material"
+        }
+      }
+    },
+    {
+      "ID": "a6dc06a8-973a-487a-a760-51a69e732069",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Floor 1"
+        },
+        "Transform": {
+          "Position": [
+            1.25,
+            -0.1,
+            0.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "04707a97-27c7-407b-acbd-b605a4cfabb6",
+      "Parent": "a6dc06a8-973a-487a-a760-51a69e732069",
+      "Components": {
+        "Name": {
+          "Value": "floor"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/floor.glb#mesh/0",
+          "Material": "assets/materials/floor.material"
+        }
+      }
+    },
+    {
+      "ID": "c1ecc469-349e-4d7a-a24b-983cfec1c4b7",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Roof 1"
+        },
+        "Transform": {
+          "Position": [
+            1.25,
+            3.0,
+            0.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "f988a3d2-3d13-40be-8750-9ab52249cec8",
+      "Parent": "c1ecc469-349e-4d7a-a24b-983cfec1c4b7",
+      "Components": {
+        "Name": {
+          "Value": "roof-flat-center"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/roof-flat-center.glb#mesh/0",
+          "Material": "assets/materials/roof.material"
+        }
+      }
+    },
+    {
+      "ID": "ffe85219-fa50-493b-a8fc-3cd1d152224c",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Floor 2"
+        },
+        "Transform": {
+          "Position": [
+            1.25,
+            -0.1,
+            -2.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "ce710e03-227e-4a9c-a226-35f4fd29668b",
+      "Parent": "ffe85219-fa50-493b-a8fc-3cd1d152224c",
+      "Components": {
+        "Name": {
+          "Value": "floor"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/floor.glb#mesh/0",
+          "Material": "assets/materials/floor.material"
+        }
+      }
+    },
+    {
+      "ID": "1264180b-c0df-4df5-921e-52806238a387",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Roof 2"
+        },
+        "Transform": {
+          "Position": [
+            1.25,
+            3.0,
+            -2.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "4116da8e-6988-4c61-9c0e-dca11c218ba9",
+      "Parent": "1264180b-c0df-4df5-921e-52806238a387",
+      "Components": {
+        "Name": {
+          "Value": "roof-flat-center"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/roof-flat-center.glb#mesh/0",
+          "Material": "assets/materials/roof.material"
+        }
+      }
+    },
+    {
+      "ID": "325817c4-45c8-497a-a0a0-f0b690f0c180",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Back Wall 2"
+        },
+        "Transform": {
+          "Position": [
+            -1.25,
+            0,
+            -3.5
+          ],
+          "Rotation": [
+            0,
+            90,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "58af7c7f-7982-4cbd-8462-26584ca61653",
+      "Parent": "325817c4-45c8-497a-a0a0-f0b690f0c180",
+      "Components": {
+        "Name": {
+          "Value": "wall"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/wall.glb#mesh/0",
+          "Material": "assets/materials/wall.material"
+        }
+      }
+    },
+    {
+      "ID": "689b75ca-e4be-464a-b0c2-d4f42266d207",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Floor 3"
+        },
+        "Transform": {
+          "Position": [
+            -1.25,
+            -0.1,
+            0.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "e51e1f47-2bbb-4e07-a37b-da7d7886c2db",
+      "Parent": "689b75ca-e4be-464a-b0c2-d4f42266d207",
+      "Components": {
+        "Name": {
+          "Value": "floor"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/floor.glb#mesh/0",
+          "Material": "assets/materials/floor.material"
+        }
+      }
+    },
+    {
+      "ID": "867ba547-5d2d-4555-8ce5-f5657ee3006c",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Roof 3"
+        },
+        "Transform": {
+          "Position": [
+            -1.25,
+            3.0,
+            0.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "4503fdee-1121-424d-b6ff-4226a2d54230",
+      "Parent": "867ba547-5d2d-4555-8ce5-f5657ee3006c",
+      "Components": {
+        "Name": {
+          "Value": "roof-flat-center"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/roof-flat-center.glb#mesh/0",
+          "Material": "assets/materials/roof.material"
+        }
+      }
+    },
+    {
+      "ID": "16f83f4d-11d4-4593-ac3e-b6875e046e70",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Floor 4"
+        },
+        "Transform": {
+          "Position": [
+            -1.25,
+            -0.1,
+            -2.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "89b46c1d-7db2-4730-8327-756598828ce3",
+      "Parent": "16f83f4d-11d4-4593-ac3e-b6875e046e70",
+      "Components": {
+        "Name": {
+          "Value": "floor"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/floor.glb#mesh/0",
+          "Material": "assets/materials/floor.material"
+        }
+      }
+    },
+    {
+      "ID": "5fdd5202-a1de-412f-b782-afc0cb151db6",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Roof 4"
+        },
+        "Transform": {
+          "Position": [
+            -1.25,
+            3.0,
+            -2.25
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.25,
+            1.25,
+            1.25
+          ]
+        }
+      }
+    },
+    {
+      "ID": "f93e07a5-a04a-4b3d-957f-b4da84dae8d1",
+      "Parent": "5fdd5202-a1de-412f-b782-afc0cb151db6",
+      "Components": {
+        "Name": {
+          "Value": "roof-flat-center"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/building/roof-flat-center.glb#mesh/0",
+          "Material": "assets/materials/roof.material"
+        }
+      }
+    },
+    {
+      "ID": "e629660b-86da-43e6-996b-757e51c9c7e4",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Table"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0.9
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3.4,
+            2.75,
+            2.35
+          ]
+        }
+      }
+    },
+    {
+      "ID": "76fdfe40-741b-4e51-b2d8-584362e1d357",
+      "Parent": "e629660b-86da-43e6-996b-757e51c9c7e4",
+      "Components": {
+        "Name": {
+          "Value": "table"
+        },
+        "Transform": {
+          "Position": [
+            -0.42,
+            0,
+            0.2235
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/furniture/table.glb#mesh/0",
+          "Material": "assets/materials/desk.material"
+        }
+      }
+    },
+    {
+      "ID": "0bc30577-0036-4d3b-85e1-f4a469a83d69",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Desk Lamp"
+        },
+        "Transform": {
+          "Position": [
+            1.12,
+            0.9,
+            1.02
+          ],
+          "Rotation": [
+            0,
+            -125,
+            0
+          ],
+          "Scale": [
+            0.85,
+            0.85,
+            0.85
+          ]
+        }
+      }
+    },
+    {
+      "ID": "a0c9e603-9346-4715-badc-c8bd3366b66e",
+      "Parent": "0bc30577-0036-4d3b-85e1-f4a469a83d69",
+      "Components": {
+        "Name": {
+          "Value": "Desk Lamp 1"
+        },
+        "Transform": {
+          "Position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Rotation": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/desk_lamp.glb#mesh/0",
+          "Material": "assets/materials/dark.material"
+        }
+      }
+    },
+    {
+      "ID": "368ef2b0-5ee3-4f99-8cdd-2bc91f0dd59a",
+      "Parent": "0bc30577-0036-4d3b-85e1-f4a469a83d69",
+      "Components": {
+        "Name": {
+          "Value": "Desk Lamp 2"
+        },
+        "Transform": {
+          "Position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Rotation": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/desk_lamp.glb#mesh/0/1",
+          "Material": "assets/materials/metal.material"
+        }
+      }
+    },
+    {
+      "ID": "82f22cca-7bd8-48a4-87c2-684ccf56477a",
+      "Parent": "0bc30577-0036-4d3b-85e1-f4a469a83d69",
+      "Components": {
+        "Name": {
+          "Value": "Desk Lamp 3"
+        },
+        "Transform": {
+          "Position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Rotation": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/desk_lamp.glb#mesh/0/2",
+          "Material": "assets/materials/glass_off.material"
+        }
+      }
+    },
+    {
+      "ID": "1997eb00-53f2-480d-ab31-fa83c60ca2df",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Books"
+        },
+        "Transform": {
+          "Position": [
+            0.62,
+            0.9,
+            1.34
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.5,
+            1.5,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "ID": "5d2aaa48-7160-47be-80d4-f4bc0009d05b",
+      "Parent": "1997eb00-53f2-480d-ab31-fa83c60ca2df",
+      "Components": {
+        "Name": {
+          "Value": "books 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/furniture/books.glb#mesh/0",
+          "Material": "assets/materials/red.material"
+        }
+      }
+    },
+    {
+      "ID": "a1c3b411-7b9e-4332-8d98-0245c2061acb",
+      "Parent": "1997eb00-53f2-480d-ab31-fa83c60ca2df",
+      "Components": {
+        "Name": {
+          "Value": "books 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/furniture/books.glb#mesh/0/1",
+          "Material": "assets/materials/paper.material"
+        }
+      }
+    },
+    {
+      "ID": "00ca786c-dbf3-4a46-8076-d3bf5c093cfe",
+      "Parent": "1997eb00-53f2-480d-ab31-fa83c60ca2df",
+      "Components": {
+        "Name": {
+          "Value": "books 3"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/furniture/books.glb#mesh/0/2",
+          "Material": "assets/materials/green.material"
+        }
+      }
+    },
+    {
+      "ID": "8559ae92-eee2-4941-a84d-cf815de18d14",
+      "Parent": "1997eb00-53f2-480d-ab31-fa83c60ca2df",
+      "Components": {
+        "Name": {
+          "Value": "books 4"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/furniture/books.glb#mesh/0/3",
+          "Material": "assets/materials/dark.material"
+        }
+      }
+    },
+    {
+      "ID": "b393881c-3046-4b9a-9e8c-0281b9bae9c8",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Radio"
+        },
+        "Transform": {
+          "Position": [
+            -0.93,
+            0.9,
+            1.3
+          ],
+          "Rotation": [
+            0,
+            168,
+            0
+          ],
+          "Scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "ID": "72515bf1-a623-47bb-8e24-f819a32bddea",
+      "Parent": "b393881c-3046-4b9a-9e8c-0281b9bae9c8",
+      "Components": {
+        "Name": {
+          "Value": "radio 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/furniture/radio.glb#mesh/0",
+          "Material": "assets/materials/dark.material"
+        }
+      }
+    },
+    {
+      "ID": "94ede011-af06-44e0-8128-ad2496fefbcb",
+      "Parent": "b393881c-3046-4b9a-9e8c-0281b9bae9c8",
+      "Components": {
+        "Name": {
+          "Value": "radio 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/furniture/radio.glb#mesh/0/1",
+          "Material": "assets/materials/leather.material"
+        }
+      }
+    },
+    {
+      "ID": "26b1f7ad-beb9-46a4-ab94-d16464dee4b1",
+      "Parent": "b393881c-3046-4b9a-9e8c-0281b9bae9c8",
+      "Components": {
+        "Name": {
+          "Value": "radio 3"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/furniture/radio.glb#mesh/0/2",
+          "Material": "assets/materials/metal.material"
+        }
+      }
+    },
+    {
+      "ID": "0173d2b3-c87c-4d27-86f4-7ad099167661",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Folder"
+        },
+        "Transform": {
+          "Position": [
+            0.92,
+            0.9,
+            0.8
+          ],
+          "Rotation": [
+            90,
+            12,
+            0
+          ],
+          "Scale": [
+            2.3,
+            2.3,
+            2.3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "1d8ddff4-9a81-441b-9c1d-5f40c2e9d7c2",
+      "Parent": "0173d2b3-c87c-4d27-86f4-7ad099167661",
+      "Components": {
+        "Name": {
+          "Value": "Back"
+        },
+        "Transform": {
+          "Position": [
+            0.04,
+            -0.005,
+            -0.06
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/folder.glb#mesh/0",
+          "Material": "assets/materials/folder.material"
+        }
+      }
+    },
+    {
+      "ID": "f62c257a-3994-4bab-aa02-849488071d6e",
+      "Parent": "0173d2b3-c87c-4d27-86f4-7ad099167661",
+      "Components": {
+        "Name": {
+          "Value": "Front"
+        },
+        "Transform": {
+          "Position": [
+            0.04,
+            -0.005,
+            -0.06
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/folder.glb#mesh/1",
+          "Material": "assets/materials/folder.material"
+        }
+      }
+    },
+    {
+      "ID": "16c87510-7d45-456f-adbe-585d181822da",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Second Folder"
+        },
+        "Transform": {
+          "Position": [
+            0.9,
+            0.945,
+            0.81
+          ],
+          "Rotation": [
+            90,
+            -4,
+            0
+          ],
+          "Scale": [
+            2.2,
+            2.2,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "ID": "fca02edf-5f3d-47d2-a42b-29217ebdd205",
+      "Parent": "16c87510-7d45-456f-adbe-585d181822da",
+      "Components": {
+        "Name": {
+          "Value": "Back"
+        },
+        "Transform": {
+          "Position": [
+            0.04,
+            -0.005,
+            -0.06
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/folder.glb#mesh/0",
+          "Material": "assets/materials/blue.material"
+        }
+      }
+    },
+    {
+      "ID": "37f342d5-dc58-412e-982f-7c547f21c92d",
+      "Parent": "16c87510-7d45-456f-adbe-585d181822da",
+      "Components": {
+        "Name": {
+          "Value": "Front"
+        },
+        "Transform": {
+          "Position": [
+            0.04,
+            -0.005,
+            -0.06
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/folder.glb#mesh/1",
+          "Material": "assets/materials/blue.material"
+        }
+      }
+    },
+    {
+      "ID": "a43b6cc1-e4fc-4741-b4d2-c3c6dce4d8fa",
+      "Parent": "1f9e5536-ec8c-4c0f-bd97-7f2522f2ca14",
+      "Components": {
+        "Name": {
+          "Value": "Light Inside"
+        },
+        "Transform": {
+          "Position": [
+            0.2,
+            2.3,
+            0.1
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "PointLight": {
+          "Diffuse": [
+            2.6,
+            2.4,
+            2.1
+          ],
+          "Constant": 1.0,
+          "Linear": 0.0,
+          "Quadratic": 0.35,
+          "Range": 5
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "baseColor": [
+    1,
+    1,
+    1,
+    1.0
+  ],
+  "metallic": 0.0,
+  "roughness": 0.7,
+  "baseColorTexture": "assets/models/characters/skin_womanAlternative.png"
+}

@@ -1,0 +1,414 @@
+{
+  "Version": 2,
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "43dba6ae-eff1-4722-8e54-e30ddafc1309",
+      "Components": {
+        "Name": {
+          "Value": "Stamp"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ID": "c990de4c-33d5-4117-9847-7fdb9196d3de",
+      "Parent": "43dba6ae-eff1-4722-8e54-e30ddafc1309",
+      "Components": {
+        "Name": {
+          "Value": "Look"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            0.00095,
+            0.00095,
+            0.00095
+          ]
+        }
+      }
+    },
+    {
+      "ID": "173f70c7-db0c-4225-b64c-807ce00347ce",
+      "Parent": "c990de4c-33d5-4117-9847-7fdb9196d3de",
+      "Components": {
+        "Name": {
+          "Value": "Block"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/0",
+          "Material": "assets/materials/green.material"
+        }
+      }
+    },
+    {
+      "ID": "597c9682-cc47-4e68-b77f-929576d92b75",
+      "Parent": "c990de4c-33d5-4117-9847-7fdb9196d3de",
+      "Components": {
+        "Name": {
+          "Value": "Rounding_1"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/1",
+          "Material": "assets/materials/green.material"
+        }
+      }
+    },
+    {
+      "ID": "215a4348-f36f-4cdd-8bb5-c20ee26799f4",
+      "Parent": "c990de4c-33d5-4117-9847-7fdb9196d3de",
+      "Components": {
+        "Name": {
+          "Value": "Cap_1"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/2",
+          "Material": "assets/materials/green.material"
+        }
+      }
+    },
+    {
+      "ID": "de2d8414-37a1-4fe0-8623-0f063a9eca13",
+      "Parent": "c990de4c-33d5-4117-9847-7fdb9196d3de",
+      "Components": {
+        "Name": {
+          "Value": "Rounding_2"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/3",
+          "Material": "assets/materials/green.material"
+        }
+      }
+    },
+    {
+      "ID": "edf89dc6-455a-45c6-8df6-fd5ccd804afc",
+      "Parent": "c990de4c-33d5-4117-9847-7fdb9196d3de",
+      "Components": {
+        "Name": {
+          "Value": "Cap_2"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/4",
+          "Material": "assets/materials/green.material"
+        }
+      }
+    },
+    {
+      "ID": "ed853d3b-0c86-40c3-b543-c1e4463c16f4",
+      "Parent": "c990de4c-33d5-4117-9847-7fdb9196d3de",
+      "Components": {
+        "Name": {
+          "Value": "Handle"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/5",
+          "Material": "assets/materials/dark.material"
+        }
+      }
+    },
+    {
+      "ID": "81332e62-3ca5-4fe7-9aaa-2a0dc31ffcfc",
+      "Parent": "43dba6ae-eff1-4722-8e54-e30ddafc1309",
+      "Components": {
+        "Name": {
+          "Value": "Glow"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            -0.001,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            0.00099,
+            0.00099,
+            0.00099
+          ]
+        },
+        "Disabled": {}
+      }
+    },
+    {
+      "ID": "6e0a309a-9d08-4986-a81e-c8622b8a29f0",
+      "Parent": "81332e62-3ca5-4fe7-9aaa-2a0dc31ffcfc",
+      "Components": {
+        "Name": {
+          "Value": "Block"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/0",
+          "Material": "assets/materials/glow_green.material"
+        }
+      }
+    },
+    {
+      "ID": "adf634b6-c8ce-4f09-952e-4cfd1593411d",
+      "Parent": "81332e62-3ca5-4fe7-9aaa-2a0dc31ffcfc",
+      "Components": {
+        "Name": {
+          "Value": "Rounding_1"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/1",
+          "Material": "assets/materials/glow_green.material"
+        }
+      }
+    },
+    {
+      "ID": "30eb84d2-f8d2-42d6-a6d7-61f114f8b2f8",
+      "Parent": "81332e62-3ca5-4fe7-9aaa-2a0dc31ffcfc",
+      "Components": {
+        "Name": {
+          "Value": "Cap_1"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/2",
+          "Material": "assets/materials/glow_green.material"
+        }
+      }
+    },
+    {
+      "ID": "706c7724-247e-4619-8e75-f0c321c4c2bc",
+      "Parent": "81332e62-3ca5-4fe7-9aaa-2a0dc31ffcfc",
+      "Components": {
+        "Name": {
+          "Value": "Rounding_2"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/3",
+          "Material": "assets/materials/glow_green.material"
+        }
+      }
+    },
+    {
+      "ID": "e51a3914-c40c-4c95-84ad-705476567a56",
+      "Parent": "81332e62-3ca5-4fe7-9aaa-2a0dc31ffcfc",
+      "Components": {
+        "Name": {
+          "Value": "Cap_2"
+        },
+        "Transform": {
+          "Position": [
+            -0.9,
+            76.09,
+            21.8
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/stamp.glb#mesh/4",
+          "Material": "assets/materials/glow_green.material"
+        }
+      }
+    }
+  ]
+}

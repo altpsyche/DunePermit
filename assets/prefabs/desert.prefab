@@ -1,0 +1,1816 @@
+{
+  "Version": 2,
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "96eb7ea3-3650-44a1-9735-18e822431b8b",
+      "Components": {
+        "Name": {
+          "Value": "Desert"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ID": "353e7341-d3e8-432f-810f-628ddbbf5022",
+      "Parent": "96eb7ea3-3650-44a1-9735-18e822431b8b",
+      "Components": {
+        "Name": {
+          "Value": "Ground"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            -0.55,
+            30
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            160,
+            1,
+            160
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "builtin/cube",
+          "Material": "assets/materials/ground.material"
+        }
+      }
+    },
+    {
+      "ID": "b2d10021-c776-4160-8748-2b553528d496",
+      "Parent": "96eb7ea3-3650-44a1-9735-18e822431b8b",
+      "Components": {
+        "Name": {
+          "Value": "Road"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            -0.03,
+            3.7
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            60,
+            0.06,
+            2.6
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "builtin/cube",
+          "Material": "assets/materials/road.material"
+        }
+      }
+    },
+    {
+      "ID": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Parent": "96eb7ea3-3650-44a1-9735-18e822431b8b",
+      "Components": {
+        "Name": {
+          "Value": "Yard"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            8
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ID": "b7a27d83-657e-42c5-9777-7262a10ad568",
+      "Prefab": "assets/prefabs/fence.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Fence 1"
+        },
+        "Transform": {
+          "Position": [
+            -6,
+            -0.05,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3,
+            3.6,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "be318a5f-36e4-4cbd-9cdd-ea89dab3a09b",
+      "Prefab": "assets/prefabs/fence.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Fence 2"
+        },
+        "Transform": {
+          "Position": [
+            -3,
+            -0.05,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3,
+            3.6,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "f0431034-6ff4-4fe7-bf45-017426d84158",
+      "Prefab": "assets/prefabs/fence.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Fence 3"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            -0.05,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3,
+            3.6,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "8b3292ac-bd92-4ab4-b20b-6ac0452a5779",
+      "Prefab": "assets/prefabs/fence.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Fence 4"
+        },
+        "Transform": {
+          "Position": [
+            3,
+            -0.05,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3,
+            3.6,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "3e886cca-1cc1-4dd7-8449-684eafd49de6",
+      "Prefab": "assets/prefabs/fence.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Fence 5"
+        },
+        "Transform": {
+          "Position": [
+            6,
+            -0.05,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3,
+            3.6,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "ab0fb640-0fb6-4e30-b74c-7bcb2c9b8799",
+      "Prefab": "assets/prefabs/fence.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Fence 6"
+        },
+        "Transform": {
+          "Position": [
+            9,
+            -0.05,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3,
+            3.6,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "b9e2e6f9-3e40-4bc6-923c-d508f54a6b09",
+      "Prefab": "assets/prefabs/fence.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Fence 7"
+        },
+        "Transform": {
+          "Position": [
+            -12,
+            -0.05,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3,
+            3.6,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "d1e4111e-4b19-42c5-919d-81aa2cde8350",
+      "Prefab": "assets/prefabs/fence.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Fence 8"
+        },
+        "Transform": {
+          "Position": [
+            -15,
+            -0.05,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3,
+            3.6,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "375e26bf-28b5-49f9-8c70-9f8a6ee21836",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Gate"
+        },
+        "Transform": {
+          "Position": [
+            -9,
+            -0.05,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3,
+            3.6,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "bef1d293-81cf-4970-9c4e-ce84b49e505c",
+      "Parent": "375e26bf-28b5-49f9-8c70-9f8a6ee21836",
+      "Components": {
+        "Name": {
+          "Value": "fence_gate 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            -0.05,
+            0.465
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/fence_gate.glb#mesh/0",
+          "Material": "assets/materials/fence.material"
+        }
+      }
+    },
+    {
+      "ID": "6de73c00-f6ae-42d3-9a32-c13157d37185",
+      "Parent": "375e26bf-28b5-49f9-8c70-9f8a6ee21836",
+      "Components": {
+        "Name": {
+          "Value": "fence_gate 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            -0.05,
+            0.465
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/fence_gate.glb#mesh/0/1",
+          "Material": "assets/materials/fence_dark.material"
+        }
+      }
+    },
+    {
+      "ID": "67bf4625-b3e9-4967-a763-11e38c1831fd",
+      "Parent": "375e26bf-28b5-49f9-8c70-9f8a6ee21836",
+      "Components": {
+        "Name": {
+          "Value": "gate 1"
+        },
+        "Transform": {
+          "Position": [
+            -0.15,
+            0.1725,
+            0.0
+          ],
+          "Rotation": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "Scale": [
+            1.86666667,
+            0.75,
+            0.75
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/fence_gate.glb#mesh/1",
+          "Material": "assets/materials/fence.material"
+        }
+      }
+    },
+    {
+      "ID": "eccaded6-6947-48dc-818b-b05052ead0a8",
+      "Parent": "375e26bf-28b5-49f9-8c70-9f8a6ee21836",
+      "Components": {
+        "Name": {
+          "Value": "gate 2"
+        },
+        "Transform": {
+          "Position": [
+            -0.15,
+            0.1725,
+            0.0
+          ],
+          "Rotation": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "Scale": [
+            1.86666667,
+            0.75,
+            0.75
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/fence_gate.glb#mesh/1/1",
+          "Material": "assets/materials/metal.material"
+        }
+      }
+    },
+    {
+      "ID": "f582c685-2a5a-4c72-bcbe-8720eca1b980",
+      "Parent": "375e26bf-28b5-49f9-8c70-9f8a6ee21836",
+      "Components": {
+        "Name": {
+          "Value": "gate 3"
+        },
+        "Transform": {
+          "Position": [
+            -0.15,
+            0.1725,
+            0.0
+          ],
+          "Rotation": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "Scale": [
+            1.86666667,
+            0.75,
+            0.75
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/fence_gate.glb#mesh/1/2",
+          "Material": "assets/materials/fence_dark.material"
+        }
+      }
+    },
+    {
+      "ID": "941c9793-4951-4dc0-bc7c-915df6495a48",
+      "Prefab": "assets/prefabs/lamp_post.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Lamp Post 1"
+        },
+        "Transform": {
+          "Position": [
+            4.4,
+            0,
+            0.35
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.9,
+            1.9,
+            1.9
+          ]
+        }
+      }
+    },
+    {
+      "ID": "72d0e1f0-6543-491f-b29b-d9590345073a",
+      "Prefab": "assets/prefabs/lamp_post.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Lamp Post 2"
+        },
+        "Transform": {
+          "Position": [
+            0.75,
+            0,
+            0.35
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.9,
+            1.9,
+            1.9
+          ]
+        }
+      }
+    },
+    {
+      "ID": "6eb6c1ad-9af3-4a39-a8bb-9cd9d614ff46",
+      "Prefab": "assets/prefabs/lamp_post.prefab",
+      "Parent": "3b30e453-6424-4729-805b-62f2084bc5cd",
+      "Components": {
+        "Name": {
+          "Value": "Lamp Post 3"
+        },
+        "Transform": {
+          "Position": [
+            -4.6,
+            0,
+            0.35
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1.9,
+            1.9,
+            1.9
+          ]
+        }
+      }
+    },
+    {
+      "ID": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Parent": "96eb7ea3-3650-44a1-9735-18e822431b8b",
+      "Components": {
+        "Name": {
+          "Value": "Horizon"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ID": "8bfc881f-ff9e-4de3-ba95-c3e5880dda90",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Head"
+        },
+        "Transform": {
+          "Position": [
+            7.5,
+            -1,
+            44
+          ],
+          "Rotation": [
+            0,
+            18,
+            0
+          ],
+          "Scale": [
+            12,
+            12,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "ID": "18077fa7-d7ad-40ba-86ca-c9c3d36cfde5",
+      "Parent": "8bfc881f-ff9e-4de3-ba95-c3e5880dda90",
+      "Components": {
+        "Name": {
+          "Value": "statue_head 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_head.glb#mesh/0",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "437fcada-2be0-4f17-9407-28c90de8f62b",
+      "Parent": "8bfc881f-ff9e-4de3-ba95-c3e5880dda90",
+      "Components": {
+        "Name": {
+          "Value": "statue_head 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_head.glb#mesh/0/1",
+          "Material": "assets/materials/stone_dark.material"
+        }
+      }
+    },
+    {
+      "ID": "4552a9fc-c286-4031-857e-85744e9e82a6",
+      "Parent": "8bfc881f-ff9e-4de3-ba95-c3e5880dda90",
+      "Components": {
+        "Name": {
+          "Value": "statue_head 3"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_head.glb#mesh/0/2",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "5e2625e6-4f19-4563-9728-2d9791a28431",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Ring"
+        },
+        "Transform": {
+          "Position": [
+            -9,
+            -0.4,
+            42
+          ],
+          "Rotation": [
+            0,
+            20,
+            0
+          ],
+          "Scale": [
+            14,
+            14,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "ID": "e7e5a79f-4dea-48dc-b678-51c110a97d9b",
+      "Parent": "5e2625e6-4f19-4563-9728-2d9791a28431",
+      "Components": {
+        "Name": {
+          "Value": "statue_ring 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_ring.glb#mesh/0",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "aa5ae81c-9d06-4e44-93ac-691ea5c7fea5",
+      "Parent": "5e2625e6-4f19-4563-9728-2d9791a28431",
+      "Components": {
+        "Name": {
+          "Value": "statue_ring 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_ring.glb#mesh/0/1",
+          "Material": "assets/materials/stone_dark.material"
+        }
+      }
+    },
+    {
+      "ID": "51d878ef-989d-4dc6-8b88-6e30ecc42a5c",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Far Head"
+        },
+        "Transform": {
+          "Position": [
+            -26,
+            -3,
+            88
+          ],
+          "Rotation": [
+            0,
+            -22,
+            0
+          ],
+          "Scale": [
+            26,
+            26,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "ID": "96bbb69d-005d-4ade-bcb3-2c52b323d009",
+      "Parent": "51d878ef-989d-4dc6-8b88-6e30ecc42a5c",
+      "Components": {
+        "Name": {
+          "Value": "statue_head 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_head.glb#mesh/0",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "da4dd038-1df7-419f-92b6-873f509c153d",
+      "Parent": "51d878ef-989d-4dc6-8b88-6e30ecc42a5c",
+      "Components": {
+        "Name": {
+          "Value": "statue_head 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_head.glb#mesh/0/1",
+          "Material": "assets/materials/stone_dark.material"
+        }
+      }
+    },
+    {
+      "ID": "e76b7f93-c696-429b-992b-23d649cc1437",
+      "Parent": "51d878ef-989d-4dc6-8b88-6e30ecc42a5c",
+      "Components": {
+        "Name": {
+          "Value": "statue_head 3"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_head.glb#mesh/0/2",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "0850430b-be2c-4053-a73a-5b4488b79d57",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Obelisk"
+        },
+        "Transform": {
+          "Position": [
+            17,
+            -0.5,
+            36
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            11,
+            11,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "ID": "f77dbd78-62c2-4a49-af80-33ace4cb63a3",
+      "Parent": "0850430b-be2c-4053-a73a-5b4488b79d57",
+      "Components": {
+        "Name": {
+          "Value": "statue_obelisk 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_obelisk.glb#mesh/0",
+          "Material": "assets/materials/stone_dark.material"
+        }
+      }
+    },
+    {
+      "ID": "9dff7547-05b0-46cb-a45f-5c996989254f",
+      "Parent": "0850430b-be2c-4053-a73a-5b4488b79d57",
+      "Components": {
+        "Name": {
+          "Value": "statue_obelisk 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_obelisk.glb#mesh/0/1",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "80cac2af-a302-439e-801c-103892b33157",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Second Obelisk"
+        },
+        "Transform": {
+          "Position": [
+            27,
+            -0.5,
+            60
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            19,
+            19,
+            19
+          ]
+        }
+      }
+    },
+    {
+      "ID": "aebe1305-51b1-48b4-8447-1622fa50a29e",
+      "Parent": "80cac2af-a302-439e-801c-103892b33157",
+      "Components": {
+        "Name": {
+          "Value": "statue_obelisk 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_obelisk.glb#mesh/0",
+          "Material": "assets/materials/stone_dark.material"
+        }
+      }
+    },
+    {
+      "ID": "d24671ed-ff79-4c33-8c85-d209410b77f0",
+      "Parent": "80cac2af-a302-439e-801c-103892b33157",
+      "Components": {
+        "Name": {
+          "Value": "statue_obelisk 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_obelisk.glb#mesh/0/1",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "88cb4070-41e4-4987-a668-4a6f0aed4fa2",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Far Ring"
+        },
+        "Transform": {
+          "Position": [
+            -1,
+            -2,
+            110
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            34,
+            34,
+            34
+          ]
+        }
+      }
+    },
+    {
+      "ID": "5f7ce8ce-f5c5-4afb-bf85-4cffa07e50c0",
+      "Parent": "88cb4070-41e4-4987-a668-4a6f0aed4fa2",
+      "Components": {
+        "Name": {
+          "Value": "statue_ring 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_ring.glb#mesh/0",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "6b63db84-6c53-4eaa-a560-aba43f8820dc",
+      "Parent": "88cb4070-41e4-4987-a668-4a6f0aed4fa2",
+      "Components": {
+        "Name": {
+          "Value": "statue_ring 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/statue_ring.glb#mesh/0/1",
+          "Material": "assets/materials/stone_dark.material"
+        }
+      }
+    },
+    {
+      "ID": "0511f280-2413-4313-83f4-7183c6f6a32a",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Cactus 1"
+        },
+        "Transform": {
+          "Position": [
+            5.2,
+            -0.05,
+            15
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            2.2,
+            2.2,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "ID": "9bce7e5e-4456-4d40-9393-31f309661d69",
+      "Parent": "0511f280-2413-4313-83f4-7183c6f6a32a",
+      "Components": {
+        "Name": {
+          "Value": "cactus_tall"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/cactus_tall.glb#mesh/0",
+          "Material": "assets/materials/cactus.material"
+        }
+      }
+    },
+    {
+      "ID": "97df2fc8-8155-4074-9c68-d467bf800497",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Cactus 2"
+        },
+        "Transform": {
+          "Position": [
+            -3.4,
+            -0.05,
+            13
+          ],
+          "Rotation": [
+            0,
+            70,
+            0
+          ],
+          "Scale": [
+            1.8,
+            1.8,
+            1.8
+          ]
+        }
+      }
+    },
+    {
+      "ID": "85f7ab91-424f-4d26-a589-53a6de1b8f13",
+      "Parent": "97df2fc8-8155-4074-9c68-d467bf800497",
+      "Components": {
+        "Name": {
+          "Value": "cactus_short"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/cactus_short.glb#mesh/0",
+          "Material": "assets/materials/cactus.material"
+        }
+      }
+    },
+    {
+      "ID": "f79ce76d-9ad2-440b-b11c-34a9c005411f",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Cactus 3"
+        },
+        "Transform": {
+          "Position": [
+            -7.5,
+            -0.05,
+            19
+          ],
+          "Rotation": [
+            0,
+            140,
+            0
+          ],
+          "Scale": [
+            3.4,
+            3.4,
+            3.4
+          ]
+        }
+      }
+    },
+    {
+      "ID": "4caac4f3-c080-478b-83fe-7ac8fc04220e",
+      "Parent": "f79ce76d-9ad2-440b-b11c-34a9c005411f",
+      "Components": {
+        "Name": {
+          "Value": "cactus_tall"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/cactus_tall.glb#mesh/0",
+          "Material": "assets/materials/cactus.material"
+        }
+      }
+    },
+    {
+      "ID": "6a8bdd92-3b88-47b8-a3fc-beab9c3936cc",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Cactus 4"
+        },
+        "Transform": {
+          "Position": [
+            10.5,
+            -0.05,
+            22
+          ],
+          "Rotation": [
+            0,
+            210,
+            0
+          ],
+          "Scale": [
+            3.2,
+            3.2,
+            3.2
+          ]
+        }
+      }
+    },
+    {
+      "ID": "88cec47f-1882-4f53-a33e-9a546edfedb6",
+      "Parent": "6a8bdd92-3b88-47b8-a3fc-beab9c3936cc",
+      "Components": {
+        "Name": {
+          "Value": "cactus_tall"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/cactus_tall.glb#mesh/0",
+          "Material": "assets/materials/cactus.material"
+        }
+      }
+    },
+    {
+      "ID": "f8f0c414-a2ef-4915-a8bb-e4fe1ae232b9",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Cactus 5"
+        },
+        "Transform": {
+          "Position": [
+            1.4,
+            -0.05,
+            24
+          ],
+          "Rotation": [
+            0,
+            280,
+            0
+          ],
+          "Scale": [
+            2.2,
+            2.2,
+            2.2
+          ]
+        }
+      }
+    },
+    {
+      "ID": "f5771ccb-8ce9-4d75-9fef-6f41f6bef33a",
+      "Parent": "f8f0c414-a2ef-4915-a8bb-e4fe1ae232b9",
+      "Components": {
+        "Name": {
+          "Value": "cactus_short"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/cactus_short.glb#mesh/0",
+          "Material": "assets/materials/cactus.material"
+        }
+      }
+    },
+    {
+      "ID": "d73b2b17-bc3f-49b8-b148-e00e48b9403d",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Rock 1"
+        },
+        "Transform": {
+          "Position": [
+            3.2,
+            -0.05,
+            19
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            2.4,
+            2.4,
+            2.4
+          ]
+        }
+      }
+    },
+    {
+      "ID": "f5fb6456-fa01-402b-b2d2-395bcda5ae14",
+      "Parent": "d73b2b17-bc3f-49b8-b148-e00e48b9403d",
+      "Components": {
+        "Name": {
+          "Value": "rock_largeA 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/rock_largeA.glb#mesh/0",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "276acd90-1ce4-4cb6-a2fd-e162ec9d194e",
+      "Parent": "d73b2b17-bc3f-49b8-b148-e00e48b9403d",
+      "Components": {
+        "Name": {
+          "Value": "rock_largeA 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/rock_largeA.glb#mesh/0/1",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "382de15a-3d78-4220-ac46-35cd6186c283",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Rock 2"
+        },
+        "Transform": {
+          "Position": [
+            -5.2,
+            -0.05,
+            16
+          ],
+          "Rotation": [
+            0,
+            50,
+            0
+          ],
+          "Scale": [
+            2.6,
+            2.6,
+            2.6
+          ]
+        }
+      }
+    },
+    {
+      "ID": "fcb084a8-051b-4e02-8fb2-08aef27eea20",
+      "Parent": "382de15a-3d78-4220-ac46-35cd6186c283",
+      "Components": {
+        "Name": {
+          "Value": "stone_tallB 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/stone_tallB.glb#mesh/0",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "bfc14a43-8432-4378-9f4b-7a0037dab83c",
+      "Parent": "382de15a-3d78-4220-ac46-35cd6186c283",
+      "Components": {
+        "Name": {
+          "Value": "stone_tallB 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/stone_tallB.glb#mesh/0/1",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "4c7ec6ee-e36e-4539-8d29-a31c54a8633a",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Rock 3"
+        },
+        "Transform": {
+          "Position": [
+            -1.8,
+            -0.05,
+            20
+          ],
+          "Rotation": [
+            0,
+            100,
+            0
+          ],
+          "Scale": [
+            1.6,
+            1.6,
+            1.6
+          ]
+        }
+      }
+    },
+    {
+      "ID": "a9e7da43-868c-47ae-bdbc-3df020bfe685",
+      "Parent": "4c7ec6ee-e36e-4539-8d29-a31c54a8633a",
+      "Components": {
+        "Name": {
+          "Value": "rock_largeA 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/rock_largeA.glb#mesh/0",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "3b80d948-6192-416a-91c9-472ee4a563a3",
+      "Parent": "4c7ec6ee-e36e-4539-8d29-a31c54a8633a",
+      "Components": {
+        "Name": {
+          "Value": "rock_largeA 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/rock_largeA.glb#mesh/0/1",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "51b02926-ce55-417b-a5ad-c8d563fac672",
+      "Parent": "1e693c40-0827-4bed-aaf5-489a765fcf97",
+      "Components": {
+        "Name": {
+          "Value": "Rock 4"
+        },
+        "Transform": {
+          "Position": [
+            8.5,
+            -0.05,
+            14
+          ],
+          "Rotation": [
+            0,
+            150,
+            0
+          ],
+          "Scale": [
+            1.5,
+            1.5,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "ID": "f70abce8-828d-472f-884c-ccdde8ea08d2",
+      "Parent": "51b02926-ce55-417b-a5ad-c8d563fac672",
+      "Components": {
+        "Name": {
+          "Value": "stone_tallB 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/stone_tallB.glb#mesh/0",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    },
+    {
+      "ID": "ad15ebdd-9836-4c04-aadb-d126b9eb3cb7",
+      "Parent": "51b02926-ce55-417b-a5ad-c8d563fac672",
+      "Components": {
+        "Name": {
+          "Value": "stone_tallB 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/stone_tallB.glb#mesh/0/1",
+          "Material": "assets/materials/stone.material"
+        }
+      }
+    }
+  ]
+}

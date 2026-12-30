@@ -1,0 +1,91 @@
+{
+  "Version": 2,
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "8f7fb9a1-b569-4803-90b7-27e37cb2331f",
+      "Components": {
+        "Name": {
+          "Value": "Fence"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            3,
+            3.6,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "ID": "4dc922f0-dba6-40fa-9980-07ba3de78986",
+      "Parent": "8f7fb9a1-b569-4803-90b7-27e37cb2331f",
+      "Components": {
+        "Name": {
+          "Value": "fence_simple 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0.465
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/fence_simple.glb#mesh/0",
+          "Material": "assets/materials/fence.material"
+        }
+      }
+    },
+    {
+      "ID": "1bc2e776-68fb-4e37-8e45-06ee33efc931",
+      "Parent": "8f7fb9a1-b569-4803-90b7-27e37cb2331f",
+      "Components": {
+        "Name": {
+          "Value": "fence_simple 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0.465
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/nature/fence_simple.glb#mesh/0/1",
+          "Material": "assets/materials/fence_dark.material"
+        }
+      }
+    }
+  ]
+}

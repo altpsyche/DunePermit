@@ -1,0 +1,91 @@
+{
+  "Version": 2,
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "ddca38ea-309d-46e6-82b0-bbdae713b994",
+      "Components": {
+        "Name": {
+          "Value": "Wide Hat"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            0.003,
+            0.003,
+            0.003
+          ]
+        }
+      }
+    },
+    {
+      "ID": "c45b450e-1661-41fa-a565-05c2b6b980d9",
+      "Parent": "ddca38ea-309d-46e6-82b0-bbdae713b994",
+      "Components": {
+        "Name": {
+          "Value": "Ribbon"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            85,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/straw_hat.glb#mesh/0",
+          "Material": "assets/materials/leather.material"
+        }
+      }
+    },
+    {
+      "ID": "b89611bd-a0e6-4524-8a21-df32882f0ede",
+      "Parent": "ddca38ea-309d-46e6-82b0-bbdae713b994",
+      "Components": {
+        "Name": {
+          "Value": "Hat"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            85,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/straw_hat.glb#mesh/1",
+          "Material": "assets/materials/straw.material"
+        }
+      }
+    }
+  ]
+}

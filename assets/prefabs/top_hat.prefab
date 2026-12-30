@@ -1,0 +1,121 @@
+{
+  "Version": 2,
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "577e730d-25aa-45fc-9864-c932a302a4a3",
+      "Components": {
+        "Name": {
+          "Value": "Top Hat"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0,
+            0,
+            0
+          ],
+          "Scale": [
+            0.04,
+            0.04,
+            0.04
+          ]
+        }
+      }
+    },
+    {
+      "ID": "da7b6e4a-87e8-4ec6-8e95-6868af519e6d",
+      "Parent": "577e730d-25aa-45fc-9864-c932a302a4a3",
+      "Components": {
+        "Name": {
+          "Value": "Top Hat 1"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/top_hat.glb#mesh/0",
+          "Material": "assets/materials/dark.material"
+        }
+      }
+    },
+    {
+      "ID": "fa1192f4-67a5-401e-adfe-23d588703b97",
+      "Parent": "577e730d-25aa-45fc-9864-c932a302a4a3",
+      "Components": {
+        "Name": {
+          "Value": "Top Hat 2"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/top_hat.glb#mesh/0/1",
+          "Material": "assets/materials/red.material"
+        }
+      }
+    },
+    {
+      "ID": "7ede6a10-1bed-471f-8d92-5c62a09233ab",
+      "Parent": "577e730d-25aa-45fc-9864-c932a302a4a3",
+      "Components": {
+        "Name": {
+          "Value": "Top Hat 3"
+        },
+        "Transform": {
+          "Position": [
+            0,
+            0,
+            0
+          ],
+          "Rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "MeshRenderer": {
+          "Mesh": "assets/models/polypizza/top_hat.glb#mesh/0/2",
+          "Material": "assets/materials/straw.material"
+        }
+      }
+    }
+  ]
+}
