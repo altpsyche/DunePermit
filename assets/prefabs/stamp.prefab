@@ -24,6 +24,11 @@
             1,
             1
           ]
+        },
+        "Stamp": {
+          "Approves": true,
+          "Reach": 6.5,
+          "Glow": "81332e62-3ca5-4fe7-9aaa-2a0dc31ffcfc"
         }
       }
     },

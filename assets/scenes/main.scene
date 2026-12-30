@@ -1,0 +1,568 @@
+{
+  "Version": 3,
+  "Camera": "796a699a-6c07-4ad4-b138-0ce8ea09d39c",
+  "Materials": [],
+  "Entities": [
+    {
+      "ID": "77a9f5c6-aaba-410e-a426-f1ef9be493e4",
+      "Components": {
+        "Name": {
+          "Value": "Sky"
+        },
+        "Environment": {
+          "IBLIntensity": 0.75,
+          "GroundColor": [
+            0.15,
+            0.15,
+            0.2
+          ],
+          "GroundIntensity": 0.5,
+          "Background": [
+            0.1,
+            0.1,
+            0.15
+          ]
+        },
+        "Atmosphere": {
+          "UseTime": true,
+          "Hour": 12.0,
+          "DayMinutes": 0.0,
+          "NoonHeight": 24.0,
+          "North": -108.0,
+          "SkyColor": [
+            0.175,
+            0.41,
+            1.0
+          ],
+          "Air": 1.0,
+          "HazeColor": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "Haze": 2.0,
+          "GroundColor": [
+            0.3,
+            0.3,
+            0.3
+          ],
+          "SunSize": 0.53,
+          "Brightness": 1.0,
+          "SunsetColor": [
+            1.0,
+            0.42,
+            0.1
+          ],
+          "Sunset": 0.25,
+          "NightColor": [
+            0.01,
+            0.02,
+            0.052
+          ],
+          "Stars": 0.8,
+          "StarBrightness": 2.0,
+          "Twinkling": 0.5,
+          "MoonColor": [
+            0.75,
+            0.85,
+            1.0
+          ],
+          "MoonBrightness": 3.5,
+          "MoonSize": 0.53,
+          "MoonPhase": 1.0
+        },
+        "PostProcessing": {
+          "Exposure": 1.0,
+          "ToneMapping": "ACES Filmic",
+          "WhitePoint": 4.0,
+          "BloomThreshold": 1.5,
+          "BloomKnee": 0.5,
+          "BloomIntensity": 0.04,
+          "BloomBlurPasses": 5,
+          "ColorGrading": false,
+          "LUTContribution": 1.0,
+          "Saturation": 1.0,
+          "Contrast": 1.0,
+          "Brightness": 0.0
+        }
+      }
+    },
+    {
+      "ID": "354fdc89-8358-456a-a575-138651974a30",
+      "Components": {
+        "Name": {
+          "Value": "Sun"
+        },
+        "DirectionalLight": {
+          "Direction": [
+            -0.5,
+            -0.5,
+            0.5
+          ],
+          "Diffuse": [
+            5.2,
+            4.5,
+            3.6
+          ]
+        }
+      }
+    },
+    {
+      "ID": "796a699a-6c07-4ad4-b138-0ce8ea09d39c",
+      "Components": {
+        "Name": {
+          "Value": "Camera"
+        },
+        "Transform": {
+          "Position": [
+            0.0,
+            1.62,
+            -0.25
+          ],
+          "Rotation": [
+            9.0,
+            0.0,
+            0.0
+          ],
+          "Scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "CameraLens": {
+          "FOV": 52.0,
+          "NearPlane": 0.05,
+          "FarPlane": 300.0
+        },
+        "Head": {
+          "Enabled": true,
+          "LookSpeed": 0.12,
+          "MostAside": 75.0,
+          "MostUp": 35.0,
+          "MostDown": 45.0
+        }
+      }
+    },
+    {
+      "ID": "88d7511c-169b-475b-a264-978bca555c4e",
+      "Prefab": "assets/prefabs/desert.prefab",
+      "Components": {}
+    },
+    {
+      "ID": "d8b78b76-11e0-4328-b14d-b95954a6cf13",
+      "Prefab": "assets/prefabs/booth.prefab",
+      "Components": {}
+    },
+    {
+      "ID": "e1c40f4d-da43-468f-899e-9d9d1a1f7b04",
+      "Prefab": "assets/prefabs/clipboard.prefab",
+      "Components": {
+        "Name": {
+          "Value": "Paper"
+        },
+        "Transform": {
+          "Position": [
+            0.33,
+            0.905,
+            0.8
+          ]
+        }
+      }
+    },
+    {
+      "ID": "54d1bf72-7d36-49bd-b88c-a6a4801d63a7",
+      "Prefab": "assets/prefabs/night_lights.prefab",
+      "Components": {}
+    },
+    {
+      "ID": "8071ee16-8f41-41b3-ba3c-3cf7acfe7aa4",
+      "Prefab": "assets/prefabs/visitor.prefab",
+      "Components": {
+        "Name": {
+          "Value": "Ilse"
+        },
+        "Transform": {
+          "Position": [
+            4.6,
+            0.0,
+            3.8
+          ],
+          "Scale": [
+            0.98,
+            0.98,
+            0.98
+          ]
+        },
+        "Visitor": {
+          "Enabled": true,
+          "Lines": [
+            "ILSE",
+            "Clothes: purple",
+            "Luggage: one suitcase"
+          ]
+        }
+      },
+      "Parts": {
+        "2e2aa17d-6efb-40f4-bdb4-8b3f8d95605b": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_womanAlternative.material"
+            }
+          }
+        },
+        "677de7c6-7cbb-4a6d-92d9-b29d96345e04": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_womanAlternative.material"
+            }
+          }
+        },
+        "695e57a1-414e-4475-85a8-66cd1c42d0fe": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_womanAlternative.material"
+            }
+          }
+        },
+        "6a6566f3-0681-4a3c-9aaf-12a5c7a20213": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_womanAlternative.material"
+            }
+          }
+        },
+        "736d4796-33c5-4cdf-8021-2c2684950c16": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_womanAlternative.material"
+            }
+          }
+        },
+        "7f8b4370-6c1f-4291-8ec4-11835a28ede2": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_womanAlternative.material"
+            }
+          }
+        }
+      }
+    },
+    {
+      "ID": "8141df9e-d0f5-449f-adde-bf85acbdceb7",
+      "Parent": "8071ee16-8f41-41b3-ba3c-3cf7acfe7aa4",
+      "Prefab": "assets/prefabs/suitcase.prefab",
+      "Components": {
+        "Transform": {
+          "Position": [
+            -0.42,
+            0.1,
+            -0.05
+          ]
+        }
+      }
+    },
+    {
+      "ID": "82f418f7-b749-49ea-89ff-7b5ea62382ec",
+      "Prefab": "assets/prefabs/visitor.prefab",
+      "Components": {
+        "Name": {
+          "Value": "Otto"
+        },
+        "Transform": {
+          "Position": [
+            6.0,
+            0.0,
+            3.8
+          ],
+          "Scale": [
+            1.06,
+            1.06,
+            1.06
+          ]
+        },
+        "Visitor": {
+          "Enabled": true,
+          "Lines": [
+            "OTTO",
+            "Clothes: red",
+            "Hat: tall",
+            "Arrived: at night"
+          ],
+          "Claim": "Night"
+        }
+      },
+      "Parts": {
+        "2e2aa17d-6efb-40f4-bdb4-8b3f8d95605b": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_man.material"
+            }
+          }
+        },
+        "677de7c6-7cbb-4a6d-92d9-b29d96345e04": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_man.material"
+            }
+          }
+        },
+        "695e57a1-414e-4475-85a8-66cd1c42d0fe": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_man.material"
+            }
+          }
+        },
+        "6a6566f3-0681-4a3c-9aaf-12a5c7a20213": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_man.material"
+            }
+          }
+        },
+        "736d4796-33c5-4cdf-8021-2c2684950c16": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_man.material"
+            }
+          }
+        },
+        "7f8b4370-6c1f-4291-8ec4-11835a28ede2": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/skin_man.material"
+            }
+          }
+        }
+      }
+    },
+    {
+      "ID": "8f110ddd-b3e7-4b5b-8895-3a0c3847aedf",
+      "Parent": "82f418f7-b749-49ea-89ff-7b5ea62382ec",
+      "Prefab": "assets/prefabs/top_hat.prefab",
+      "Components": {
+        "Name": {
+          "Value": "Hat"
+        },
+        "Transform": {
+          "Position": [
+            0.0,
+            1.745,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "ID": "1f7cdf36-edc1-46a7-b296-f7ba6915e2a7",
+      "Prefab": "assets/prefabs/visitor.prefab",
+      "Components": {
+        "Name": {
+          "Value": "Vera"
+        },
+        "Transform": {
+          "Position": [
+            7.3,
+            0.0,
+            3.8
+          ],
+          "Scale": [
+            0.94,
+            0.94,
+            0.94
+          ]
+        },
+        "Visitor": {
+          "Enabled": true,
+          "Lines": [
+            "VERA",
+            "Clothes: green",
+            "Hat: wide",
+            "Weather: the sun is shining"
+          ],
+          "Claim": "Day"
+        }
+      }
+    },
+    {
+      "ID": "fd9cc369-44c5-47b2-83dd-427ed9393208",
+      "Parent": "1f7cdf36-edc1-46a7-b296-f7ba6915e2a7",
+      "Prefab": "assets/prefabs/wide_hat.prefab",
+      "Components": {
+        "Name": {
+          "Value": "Hat"
+        },
+        "Transform": {
+          "Position": [
+            0.0,
+            1.7,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "ID": "66b10248-2435-4618-a744-50ac564953d3",
+      "Components": {
+        "Name": {
+          "Value": "Day"
+        },
+        "Day": {
+          "Enabled": true,
+          "Visitors": [
+            "8071ee16-8f41-41b3-ba3c-3cf7acfe7aa4",
+            "82f418f7-b749-49ea-89ff-7b5ea62382ec",
+            "1f7cdf36-edc1-46a7-b296-f7ba6915e2a7"
+          ],
+          "Sky": "77a9f5c6-aaba-410e-a426-f1ef9be493e4",
+          "Paper": "e1c40f4d-da43-468f-899e-9d9d1a1f7b04",
+          "Lamps": "54d1bf72-7d36-49bd-b88c-a6a4801d63a7",
+          "Credits": [
+            "DUNE PERMIT",
+            "",
+            "Characters, booth, desk, fence, plants, stones, books, radio, lamp posts:",
+            "  Kenney (kenney.nl), CC0",
+            "Rubber stamp, cowboy hat: Poly by Google, CC BY 3.0",
+            "Top hat: jeremy, CC BY 3.0",
+            "Clipboard: William Murphy, CC BY 3.0",
+            "File folder: Ryan Dewalt, CC BY 3.0",
+            "Suitcase: smallbigsquare, CC0",
+            "Desk lamp: Quaternius, CC0",
+            "",
+            "Most colors were changed. Details: LICENSES.txt"
+          ],
+          "Window": [
+            0.0,
+            0.0,
+            3.3
+          ],
+          "WayIn": [
+            -9.0,
+            0.0,
+            7.5
+          ],
+          "WayBack": [
+            11.0,
+            0.0,
+            4.2
+          ],
+          "ChangeTime": 5.0
+        }
+      }
+    },
+    {
+      "ID": "a03351a9-179b-4a29-9c84-9367462ae66b",
+      "Prefab": "assets/prefabs/stamp.prefab",
+      "Components": {
+        "Name": {
+          "Value": "Stamp Approve"
+        },
+        "Transform": {
+          "Position": [
+            -0.22,
+            0.9,
+            0.92
+          ]
+        },
+        "Stamp": {
+          "Enabled": true,
+          "Target": "66b10248-2435-4618-a744-50ac564953d3"
+        }
+      }
+    },
+    {
+      "ID": "ceff6baf-ce0f-4934-bee1-916aafcf2144",
+      "Prefab": "assets/prefabs/stamp.prefab",
+      "Components": {
+        "Name": {
+          "Value": "Stamp Deny"
+        },
+        "Transform": {
+          "Position": [
+            -0.56,
+            0.9,
+            0.92
+          ]
+        },
+        "Stamp": {
+          "Enabled": true,
+          "Approves": false,
+          "Target": "66b10248-2435-4618-a744-50ac564953d3"
+        }
+      },
+      "Parts": {
+        "173f70c7-db0c-4225-b64c-807ce00347ce": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/red.material"
+            }
+          }
+        },
+        "215a4348-f36f-4cdd-8bb5-c20ee26799f4": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/red.material"
+            }
+          }
+        },
+        "30eb84d2-f8d2-42d6-a6d7-61f114f8b2f8": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/glow_red.material"
+            }
+          }
+        },
+        "597c9682-cc47-4e68-b77f-929576d92b75": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/red.material"
+            }
+          }
+        },
+        "6e0a309a-9d08-4986-a81e-c8622b8a29f0": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/glow_red.material"
+            }
+          }
+        },
+        "706c7724-247e-4619-8e75-f0c321c4c2bc": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/glow_red.material"
+            }
+          }
+        },
+        "adf634b6-c8ce-4f09-952e-4cfd1593411d": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/glow_red.material"
+            }
+          }
+        },
+        "de2d8414-37a1-4fe0-8623-0f063a9eca13": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/red.material"
+            }
+          }
+        },
+        "e51a3914-c40c-4c95-84ad-705476567a56": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/glow_red.material"
+            }
+          }
+        },
+        "edf89dc6-455a-45c6-8df6-fd5ccd804afc": {
+          "Components": {
+            "MeshRenderer": {
+              "Material": "assets/materials/red.material"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

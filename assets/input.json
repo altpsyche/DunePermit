@@ -1,0 +1,7 @@
+{
+  "Look": { "type": "motion", "bindings": [ "MouseMove", { "control": "RightStick", "speed": 900 } ] },
+  "Use": { "type": "button", "bindings": [ "MouseLeft", "GamepadA" ] },
+  "LetGo": { "type": "button", "bindings": [ "Escape" ] },
+  "Credits": { "type": "button", "bindings": [ "C", "GamepadBack" ] },
+  "NextDay": { "type": "button", "bindings": [ "Enter", "GamepadStart" ] }
+}

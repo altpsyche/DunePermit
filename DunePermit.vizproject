@@ -1,0 +1,9 @@
+{
+  "name": "DunePermit",
+  "engine": "0.1",
+  "assets": "assets",
+  "startScene": "assets/scenes/main.scene",
+  "window": {
+    "title": "Dune Permit"
+  }
+}

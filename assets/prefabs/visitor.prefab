@@ -24,6 +24,12 @@
             1,
             1
           ]
+        },
+        "SmoothMotion": {},
+        "Visitor": {
+          "Lines": [],
+          "Claim": "Nothing",
+          "Speed": 1.6
         }
       }
     },
