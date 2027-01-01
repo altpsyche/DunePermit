@@ -1,10 +1,13 @@
 {
   "baseColor": [
-    0.62,
-    0.4,
+    0.72,
+    0.44,
     0.22,
     1.0
   ],
   "metallic": 0.0,
-  "roughness": 0.85
+  "roughness": 1.0,
+  "normalTexture": "assets/polyhaven/sand_03/normal.jpg",
+  "metallicRoughnessTexture": "assets/polyhaven/damp_sand/arm.jpg",
+  "occlusionTexture": "assets/polyhaven/damp_sand/arm.jpg"
 }

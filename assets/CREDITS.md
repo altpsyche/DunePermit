@@ -2,7 +2,7 @@
 
 All models in this game were made by artists, who share them for free. Thank you!
 
-The engine makes only two shapes itself: the flat ground and the road.
+Only the sand and the road come from a program: [tools/prepare_models.py](../tools/prepare_models.py).
 
 ## Kenney
 
@@ -32,6 +32,20 @@ Downloaded from https://poly.pizza. All of them are in `models/polypizza`.
 
 CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
 
+## Textures
+
+From Poly Haven (https://polyhaven.com). License: CC0 1.0. They are not in the repository, `tools/get_textures.py` downloads them.
+
+| Texture | Artist | Used for |
+|---|---|---|
+| [Rosewood Veneer1](https://polyhaven.com/a/rosewood_veneer1) | Jenelle van Heerden | Desk |
+| [Blue Painted Planks](https://polyhaven.com/a/blue_painted_planks) | Rob Tuytel | Booth |
+| [Weathered Planks](https://polyhaven.com/a/weathered_planks) | Dario Barresi, Dimitrios Savva | Fence, lamp posts |
+| [Old Planks 02](https://polyhaven.com/a/old_planks_02) | Rob Tuytel | Floor |
+| [Sandstone Cracks](https://polyhaven.com/a/sandstone_cracks) | Rob Tuytel | Statues, rocks |
+| [Damp Sand](https://polyhaven.com/a/damp_sand) | eye-candy.xyz | Sand, road |
+| [Sand 03](https://polyhaven.com/a/sand_03) | Charlotte Baglioni | Sand |
+
 ## Changes
 
-The files of the models are as their artists made them, some with another file name. In the game, the models have other sizes, and most of them have other colors.
+The shapes of the models are as their artists made them, some with another file name. The walls, floor, roof, desk, fence, gate, statues and rocks have new texture coordinates. In the game, the models have other sizes, and most of them have other colors.

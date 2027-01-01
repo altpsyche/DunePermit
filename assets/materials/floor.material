@@ -1,10 +1,14 @@
 {
   "baseColor": [
-    0.16,
-    0.09,
-    0.06,
+    0.8,
+    0.7,
+    0.6,
     1.0
   ],
   "metallic": 0.0,
-  "roughness": 0.7
+  "roughness": 0.9,
+  "baseColorTexture": "assets/polyhaven/old_planks_02/color.jpg",
+  "normalTexture": "assets/polyhaven/old_planks_02/normal.jpg",
+  "metallicRoughnessTexture": "assets/polyhaven/old_planks_02/arm.jpg",
+  "occlusionTexture": "assets/polyhaven/old_planks_02/arm.jpg"
 }

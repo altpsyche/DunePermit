@@ -1,10 +1,13 @@
 {
   "baseColor": [
-    0.36,
-    0.17,
-    0.36,
+    0.52,
+    0.24,
+    0.46,
     1.0
   ],
   "metallic": 0.0,
-  "roughness": 0.85
+  "roughness": 1.0,
+  "normalTexture": "assets/polyhaven/sandstone_cracks/normal.jpg",
+  "metallicRoughnessTexture": "assets/polyhaven/sandstone_cracks/arm.jpg",
+  "occlusionTexture": "assets/polyhaven/sandstone_cracks/arm.jpg"
 }

@@ -2,7 +2,7 @@
 
 You stand behind a desk in a desert. Compare the visitor with the paper, and stamp it. What is stamped becomes true.
 
-Made with the [VizPsyche Engine](https://github.com/altpsyche/vis-psyche) 0.1. Open `DunePermit.vizproject` in its editor, and press F5.
+Made with the [VizPsyche Engine](https://github.com/altpsyche/vis-psyche) 0.1. First get the textures, which are not in this repository: `python3 tools/get_textures.py`. Then open `DunePermit.vizproject` in the editor, and press F5.
 
 | Input | Action |
 |---|---|

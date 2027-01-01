@@ -1,10 +1,14 @@
 {
   "baseColor": [
-    0.1,
-    0.22,
-    0.23,
+    0.75,
+    0.95,
+    0.9,
     1.0
   ],
   "metallic": 0.0,
-  "roughness": 0.85
+  "roughness": 1.0,
+  "baseColorTexture": "assets/polyhaven/blue_painted_planks/color.jpg",
+  "normalTexture": "assets/polyhaven/blue_painted_planks/normal.jpg",
+  "metallicRoughnessTexture": "assets/polyhaven/blue_painted_planks/arm.jpg",
+  "occlusionTexture": "assets/polyhaven/blue_painted_planks/arm.jpg"
 }

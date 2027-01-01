@@ -37,8 +37,8 @@
         "Transform": {
           "Position": [
             0,
-            -0.55,
-            30
+            0,
+            0
           ],
           "Rotation": [
             0,
@@ -46,13 +46,13 @@
             0
           ],
           "Scale": [
-            160,
             1,
-            160
+            1,
+            1
           ]
         },
         "MeshRenderer": {
-          "Mesh": "builtin/cube",
+          "Mesh": "assets/models/desert/dunes.glb#mesh/0",
           "Material": "assets/materials/ground.material"
         }
       }
@@ -67,8 +67,8 @@
         "Transform": {
           "Position": [
             0,
-            -0.03,
-            3.7
+            0,
+            0
           ],
           "Rotation": [
             0,
@@ -76,13 +76,13 @@
             0
           ],
           "Scale": [
-            60,
-            0.06,
-            2.6
+            1,
+            1,
+            1
           ]
         },
         "MeshRenderer": {
-          "Mesh": "builtin/cube",
+          "Mesh": "assets/models/desert/dunes.glb#mesh/1",
           "Material": "assets/materials/road.material"
         }
       }
